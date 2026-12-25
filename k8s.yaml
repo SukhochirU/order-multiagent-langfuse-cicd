@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: sukhochir/order-multiagent
+        image: sukhochir/order-multiagent:a080d7b66e457e27e36a7b2984fb1f37c01f8e86
         imagePullPolicy: Always
 
         ports:
